@@ -22,6 +22,8 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // words where it belongs.
 const text = "Morse. Grandma's 'ok' took three separate Tuesdays.";
 
+// Verified locally: entry.txt holds exactly the 51-character line
+// above plus one trailing newline, nothing else.
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outDir, { recursive: true });
 writeFileSync(`${outDir}/entry.txt`, text + "\n");
